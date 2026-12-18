@@ -56,41 +56,40 @@ Currently, I'm building practical expertise in Business Analysis, SQL, Microsoft
 
 ## 🚀 Featured Portfolio Projects
 
-### 1. 🏦 Digital Lending Onboarding – Drop-off Analysis & Process Redesign
+### 1. 📉 Customer Churn & Retention Analysis (SQL + Power BI + full BA documentation)
 
-**Domain:** Banking | FinTech
+**Domain:** Subscription / Streaming
 
-**Objective:** Analyse the digital lending journey, identify customer drop-off points, and recommend improvements to increase application conversion.
-
-**Key Activities:**
-- Analyse application funnel performance using SQL.
-- Identify customer abandonment patterns.
-- Evaluate KYC verification and document upload performance.
-- Investigate underwriting delays.
-- Develop interactive Power BI dashboards.
-- Recommend business process improvements.
-
-**Tools:** SQL | Power BI | Excel | Business Analysis
-
-**Status:** In Progress
-
-*Independent case study using synthetic data.*
-
-### 2. 🛒 E-commerce Returns & Customer Retention Analysis
-
-**Domain:** E-commerce
-
-**Objective:** Understand customer return behaviour, analyse retention trends, and identify opportunities for improving customer experience.
+**Objective:** For a fictional streaming company, find out who is leaving and why, document the requirements, and build a dashboard and a retention list.
 
 **Key Activities:**
-- Analyse product return patterns.
-- Identify customer behaviour trends.
-- Evaluate retention metrics.
-- Develop data-driven business recommendations.
+- Wrote a BRD, FRD, 11 user stories with acceptance criteria, a traceability matrix and 14 UAT test cases.
+- Analysed 2,000 customers and 2,719 support tickets with SQL (13 queries, including data-quality checks).
+- Built a 2-page Power BI dashboard with DAX measures.
+- Found that monthly contracts churn at 43.7% versus 8.6% on annual, and built a rule-based risk score that flags 92 high-risk customers.
 
-**Tools:** SQL | Excel | Power BI
+**Tools:** SQL | Power BI | DAX | BRD | FRD | User Stories | UAT
 
-**Status:** Planned
+**Link:** [Customer-Churn-Retention-Analysis](https://github.com/aman759910/Customer-Churn-Retention-Analysis)
+
+*Independent practice project using a fictional company and synthetic data.*
+
+### 2. 📊 Sales Performance Analytics Dashboard (SQL + Power BI)
+
+**Domain:** Sales Analytics
+
+**Objective:** Find where profit leaks in a sales business and recommend actions.
+
+**Key Activities:**
+- Built a 2-page Power BI dashboard (DAX, star schema) on a 10,000-row sample dataset (2022–2025).
+- Wrote 7 SQL queries (joins, CTEs, LAG) on growth, margins and discount impact.
+- Found that discounts of 30% and above cause losses and recommended capping discounts at 20%.
+
+**Tools:** SQL | Power BI | DAX | Excel
+
+**Link:** [Sales-Performance-Analytics-Dashboard](https://github.com/aman759910/Sales-Performance-Analytics-Dashboard)
+
+*Independent practice project using sample data.*
 
 ## 🎯 Core Competencies
 
@@ -125,7 +124,7 @@ Guru Nanak Institute of Hotel Management
 
 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/aman-j-a885621b7/)
 
-💻 GitHub: [Explore my repositories](https://github.com/aman759759910)
+💻 GitHub: [Explore my repositories](https://github.com/aman759910)
 
 📧 Email: amanrahi7599@gmail.com
 
