@@ -46,11 +46,11 @@ Currently, I'm building practical expertise in Business Analysis, SQL, Microsoft
 
 ✨ Experience in customer-facing business operations and admissions counselling.
 
-📞 Handle 200+ outbound calls daily and manage CRM follow-ups.
+📞 Handled 200+ outbound calls daily and managed CRM follow-ups (UNext Learning, Jun-Oct 2026).
 
-📊 Monitor operational KPIs, including call volume, follow-up activity, and conversions.
+📊 Monitored operational KPIs, including call volume, follow-up activity, and conversions.
 
-🔍 Understand customer requirements and support resolution of operational issues.
+🔍 Understood customer requirements and supported resolution of operational issues.
 
 🎓 MBA graduate with Marketing specialization and Finance minor.
 
@@ -105,7 +105,7 @@ Currently, I'm building practical expertise in Business Analysis, SQL, Microsoft
 ## 🌱 Currently Learning
 
 📊 Advanced Microsoft Excel  
-🗄️ SQL for Business Analysis  
+🗄️ SQL for Business Analysis and Python (pandas)  
 📈 Power BI & DAX  
 📝 BRD, FRD & User Stories  
 🔄 Agile & Scrum Methodologies  
